@@ -1,0 +1,19 @@
+# 原程序二进制（不推，仓库只含重建源码与 tools）
+/dna.exe
+
+# 逆向工作产物
+/extracted/
+/payload_decompressed.bin
+/onefile_extracted.bin
+/sandbox/
+/dist/
+/build/
+__pycache__/
+*.pyc
+*.spec
+
+# 运行产物
+DNA_*/
+local/
+setup.json
+*.log

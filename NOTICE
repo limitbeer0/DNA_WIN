@@ -1,0 +1,55 @@
+NOTICE / 版权声明
+=================
+
+本仓库中的 Python 源码（dna.py）是从原作者发布的二进制程序逆向重建而来。
+
+原作者 / Original Author
+------------------------
+  姓名/ID : tao1996
+  联系方式: QQ 903501507
+  程序名称: DNA-ROM-TOOLS
+  程序版本: 20230526
+  更新地址: https://gitee.com/tao1996/dna_version
+
+  DNA-ROM-TOOLS 的设计与实现版权归原作者 tao1996 所有。
+  本仓库不主张对上述程序的任何版权。
+
+本仓库内容的性质
+----------------
+  本仓库不是原作者发布的源码。原作者从未公开过 Python 源码。
+  本仓库的 dna.py 是通过逆向工程从 Nuitka 编译产物还原的等价实现：
+    - 函数名、变量名、字符串常量、命令模板、菜单文案、配置键值：精确提取
+    - UI 布局（含 ANSI 配色、空行位置）：raw 字节级对比一致
+    - 函数内部控制流：依据菜单交互逻辑重建（等价实现，非逐字节原始源码）
+
+  原始样本 SHA256:
+    DC4D7DE41BB13EC2EDB84015B2B1E1877F431155337216462DA6251EFB9B1801
+
+本仓库包含
+----------
+  - dna.py        逆向重建的 Python 源码
+  - tools/        原程序内嵌的命令行工具（18 个文件，约 19.6 MB）
+                  仅为保证源码可独立运行与自动构建而随仓库分发，
+                  这些工具的版权归各自作者所有（见下方"第三方组件"）
+  - .github/workflows/build.yml   GitHub Actions 自动构建配置
+
+本仓库不包含
+------------
+  - 原程序二进制 dna.exe
+  - 任何解包产物（payload dump、extracted/ 等）
+
+用途限制
+--------
+  仅供学习逆向工程与 Nuitka 编译产物分析技术使用。
+  若原作者 tao1996 要求，请立即删除本仓库内容。
+
+第三方组件
+----------
+  原程序内嵌的第三方工具版权归各自作者：
+    Magisk (magiskboot)  - John Wu / Magisk 项目
+    AOSP (lpmake, payload) - Google / AOSP
+    erofs-utils          - Huawei / erofs-utils
+    e2fsprogs            - Theodore Ts'o 等
+    brotli               - Google
+    busybox              - Erik Andersen / busybox 项目
+    cygwin               - Red Hat / Cygwin 项目
